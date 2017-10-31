@@ -51,9 +51,11 @@ Login lagi dan periksa apakah nama host sudah benar, dengan perintah ini:
 Outputnya akan seperti ini:
 
 root@server1:/tmp# hostname
+
 server1
 
 root@server1:/tmp# hostname -f
+
 server1.example.com
 
 
